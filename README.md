@@ -26,10 +26,10 @@ Microsoft TFS/ADO web extensions are powered by Node.js under the hood. Simply o
 
 ### Prerequisites
 
-* Node.js (`choco install nodejs --version="20.19.4"` or `nvm install 20` or [web](https://nodejs.org))
+* Node.js (`choco install nodejs --version="24.23.0"` or `nvm install 24` or [web](https://nodejs.org))
   * Pre-v6 tasks: 10.15.3 (EOL)
   * v6 tasks: 16.20.2 (EOL)
-  * v7 tasks: 20.19.4 (LTS)
+  * v7 tasks: 24.23.0 (LTS), falling back to 20.19.4 (EOL) on agents older than 4.265.1
 * NPM: 5.6.0+ (`npm install npm@latest -g`)
 * TFX (`npm install tfx-cli -g`)
 * Install golang (`choco install golang` or `brew install go` or [web](https://golang.org))
